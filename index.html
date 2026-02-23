@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Buscador de Jugadores</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+      text-align: center;
+      width: 350px;
+    }
+
+    h1 {
+      margin-bottom: 20px;
+    }
+
+    input {
+      padding: 12px;
+      width: 80%;
+      border-radius: 10px;
+      border: 2px solid #ddd;
+      font-size: 16px;
+      outline: none;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 10px;
+      background: #2c5364;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #203a43;
+      transform: scale(1.05);
+    }
+
+    .card {
+      margin-top: 20px;
+      padding: 20px;
+      border-radius: 15px;
+      background: #f4f4f4;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+
+    .error {
+      margin-top: 15px;
+      color: red;
+      font-weight: bold;
+    }
+  </style>
+
+</head>
+<body>
+
+  <div class="container">
+    <h1> Buscar Jugador</h1>
+
+    <input type="number" id="playerId" placeholder="ID del 1 al 20">
+    <button id="buscar">Buscar</button>
+
+    <div id="resultado"></div>
+  </div>
+
+  <!-- Conectamos el JavaScript externo -->
+  <script src="script.js"></script>
+
+</body>
+</html>
